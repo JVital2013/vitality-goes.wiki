@@ -2,6 +2,8 @@ The first time you use the Sanchez.sh script included in Vitality GOES, it will 
 
 All images have been sourced from the [NASA Visible Earth Website](https://visibleearth.nasa.gov/), but are linked below for your convenience.
 
+### Day time
+
 * **January:** [https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74243/world.topo.200401.3x21600x10800.jpg](https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74243/world.topo.200401.3x21600x10800.jpg)
 * **February:** [https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74268/world.topo.200402.3x21600x10800.jpg](https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74268/world.topo.200402.3x21600x10800.jpg)
 * **March:** [https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74293/world.topo.200403.3x21600x10800.jpg](https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74293/world.topo.200403.3x21600x10800.jpg)
