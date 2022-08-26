@@ -1,3 +1,5 @@
+_NOTE: This documentation is for a future release and does not apply to the current script._
+
 The first time you use the Sanchez.sh script included in Vitality GOES, it will automatically download 13 images to use as an underlay: one for the script will function without internet. You can also manually download the necessary images and save them in the Resources folder found in the same directory as Sanchez.sh.
 
 All images have been sourced from the [NASA Visible Earth Website](https://visibleearth.nasa.gov/), but are linked below for your convenience.
@@ -18,6 +20,4 @@ All images have been sourced from the [NASA Visible Earth Website](https://visib
 * **December:** [https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74518/world.topo.200412.3x21600x10800.jpg](https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74518/world.topo.200412.3x21600x10800.jpg)
 
 ### Night time
-The original image can be found at [https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l](https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l), but here is a copy scaled to the correct resolution:
-
-_NOTE: This documentation is for a future release and does not apply to the current script._
+The original image can be found at [https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l](https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l), but a copy scaled down to the correct resolution can be found at [here](https://www.dropbox.com/s/cu4g3sbfngjomgk/dnb_land_ocean_ice.2012.21600x10800_geo.jpg?dl=1).
