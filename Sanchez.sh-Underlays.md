@@ -20,4 +20,4 @@ All images have been sourced from the [NASA Visible Earth Website](https://visib
 * **December:** [https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74518/world.topo.200412.3x21600x10800.jpg](https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74518/world.topo.200412.3x21600x10800.jpg)
 
 ### Night time
-The original image can be found at [https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l](https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l), but a copy scaled down to the correct resolution can be found at [here](https://www.dropbox.com/s/cu4g3sbfngjomgk/dnb_land_ocean_ice.2012.21600x10800_geo.jpg?dl=1).
+The original image can be found at [https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l](https://visibleearth.nasa.gov/images/79765/night-lights-2012-map/79769l), but a copy scaled down to the correct resolution can be found [here](https://www.dropbox.com/s/cu4g3sbfngjomgk/dnb_land_ocean_ice.2012.21600x10800_geo.jpg?dl=1).
