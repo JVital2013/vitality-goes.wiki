@@ -4,7 +4,8 @@ Documentation available in the main git repo:
 
 * [Main Readme](https://github.com/JVital2013/vitality-goes/blob/main/README.md)
 * [Vitality GOES Traduccion al Español](https://github.com/JVital2013/vitality-goes/blob/main/docs/Vitality-Goes-traduccion-al-espa%C3%B1ol.pdf)
-* [How to configure Vitality GOES](https://github.com/JVital2013/vitality-goes/blob/main/docs/config.md)
-* [Grafana Compatibility](https://github.com/JVital2013/vitality-goes/blob/main/docs/grafana-compatibility.md)
-* [Helper script documentation](https://github.com/JVital2013/vitality-goes/blob/main/docs/scripts.md)
 * [EMWIN data and how it's used](https://github.com/JVital2013/vitality-goes/blob/main/docs/used-emwin-data.md)
+* [Grafana Compatibility](https://github.com/JVital2013/vitality-goes/blob/main/docs/grafana-compatibility.md)
+* [How to configure Vitality GOES](https://github.com/JVital2013/vitality-goes/blob/main/docs/config.md)
+* [Integrating Vitality GOES into Home Assistant](https://github.com/JVital2013/vitality-goes/blob/main/docs/home-assistant.md)
+* [Helper script documentation](https://github.com/JVital2013/vitality-goes/blob/main/docs/scripts.md)
