@@ -1,6 +1,9 @@
 # Feature Overview
 [![Feature Overview Video](https://img.youtube.com/vi/o5ISR0bBFo0/0.jpg)](https://www.youtube.com/watch?v=o5ISR0bBFo0)
 
+# Quick Start with SatDump on Windows
+[![Quick Start with SatDump on Windows](https://img.youtube.com/vi/XMDAiUjzkhw/0.jpg)](https://www.youtube.com/watch?v=XMDAiUjzkhw)
+
 # Desktop/Tablet
 <a href="https://user-images.githubusercontent.com/24253715/196067128-bdc2c918-7e73-41cf-a5a7-720440f314d5.png"><img src="https://user-images.githubusercontent.com/24253715/196067128-bdc2c918-7e73-41cf-a5a7-720440f314d5.png" width=400px /></a>
 <a href="https://user-images.githubusercontent.com/24253715/196067129-9712c085-ccfc-459f-a2bb-1c49f3ff4b85.png"><img src="https://user-images.githubusercontent.com/24253715/196067129-9712c085-ccfc-459f-a2bb-1c49f3ff4b85.png" width=400px /></a>
