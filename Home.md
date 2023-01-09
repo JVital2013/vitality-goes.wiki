@@ -9,3 +9,4 @@ Documentation available in the main git repo:
 * [How to configure Vitality GOES](https://github.com/JVital2013/vitality-goes/blob/main/docs/config.md)
 * [Integrating Vitality GOES into Home Assistant](https://github.com/JVital2013/vitality-goes/blob/main/docs/home-assistant.md)
 * [Helper script documentation](https://github.com/JVital2013/vitality-goes/blob/main/docs/scripts.md)
+* [Themes](https://github.com/JVital2013/vitality-goes/blob/main/docs/themes.md)
