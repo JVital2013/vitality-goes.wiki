@@ -29,3 +29,22 @@
 <a href="https://user-images.githubusercontent.com/24253715/196066588-506c1a12-338e-41fc-9781-74d101254db6.PNG"><img src="https://user-images.githubusercontent.com/24253715/196066588-506c1a12-338e-41fc-9781-74d101254db6.PNG" width=300px /></a>
 <a href="https://user-images.githubusercontent.com/24253715/196066589-bfee4727-204d-471e-ae46-45ca9e43f3a5.PNG"><img src="https://user-images.githubusercontent.com/24253715/196066589-bfee4727-204d-471e-ae46-45ca9e43f3a5.PNG" width=300px /></a>
 <a href="https://user-images.githubusercontent.com/24253715/196066590-b8023683-265e-4073-b814-0c11df59fd2b.PNG"><img src="https://user-images.githubusercontent.com/24253715/196066590-b8023683-265e-4073-b814-0c11df59fd2b.PNG" width=300px /></a>
+
+# Themes
+Starting with version 1.3, four additional themes come with Vitality GOES. For more information, including on how to make your own theme, see the themes documentation.
+
+## GOES Assistant
+<a href='https://user-images.githubusercontent.com/24253715/211371588-35645c2b-e76d-4c60-875b-03637378d250.png'><img src='https://user-images.githubusercontent.com/24253715/211371588-35645c2b-e76d-4c60-875b-03637378d250.png' width='49%'></a>
+<a href='https://user-images.githubusercontent.com/24253715/211371584-62f2f649-68be-4b22-9651-2dbb8016e7b7.png'><img src='https://user-images.githubusercontent.com/24253715/211371584-62f2f649-68be-4b22-9651-2dbb8016e7b7.png' width='49%'></a>
+
+## Dark Red
+<a href='https://user-images.githubusercontent.com/24253715/211372372-30fb861b-613d-474c-94b9-4f140fda282e.png'><img src='https://user-images.githubusercontent.com/24253715/211372372-30fb861b-613d-474c-94b9-4f140fda282e.png' width='49%'></a>
+<a href='https://user-images.githubusercontent.com/24253715/211372370-c41544f1-95ed-428c-986f-83350727a4aa.png'><img src='https://user-images.githubusercontent.com/24253715/211372370-c41544f1-95ed-428c-986f-83350727a4aa.png' width='49%'></a>
+
+## Purple
+<a href='https://user-images.githubusercontent.com/24253715/211372642-4c47a55c-9916-4f91-961e-78a071dd7696.png'><img src='https://user-images.githubusercontent.com/24253715/211372642-4c47a55c-9916-4f91-961e-78a071dd7696.png' width='49%'></a>
+<a href='https://user-images.githubusercontent.com/24253715/211372636-5674bf95-93ad-41be-98c6-dfc370593fe8.png'><img src='https://user-images.githubusercontent.com/24253715/211372636-5674bf95-93ad-41be-98c6-dfc370593fe8.png' width='49%'></a>
+
+## RobCo's Unified Operating System (UOS)
+<a href='https://user-images.githubusercontent.com/24253715/211372823-dda82262-9399-4821-9cd6-3dedcda4cb1c.png'><img src='https://user-images.githubusercontent.com/24253715/211372823-dda82262-9399-4821-9cd6-3dedcda4cb1c.png' width='49%'></a>
+<a href='https://user-images.githubusercontent.com/24253715/211372824-7cd564fd-c5cb-4ae1-bb01-b72813002af7.png'><img src='https://user-images.githubusercontent.com/24253715/211372824-7cd564fd-c5cb-4ae1-bb01-b72813002af7.png' width='49%'></a>
